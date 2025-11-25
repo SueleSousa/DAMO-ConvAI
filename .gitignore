@@ -131,3 +131,13 @@ dmypy.json
 # Pycharm
 .idea
 .DS_Store
+
+# Dados grandes - não devem estar no Git
+bird/llm/data/dev_databases/
+bird/llm/data/dev.json
+bird/llm/data/dev_gold.sql
+bird/llm/data/*.sql
+bird/llm/exp_result/
+*.xlsx
+*.sqlite
+*.db
